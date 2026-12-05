@@ -14,10 +14,10 @@
 8. **Heuristic Evaluation:** reviewed the interfaces against Nielsen’s ten heuristics and added the missing interfaces (confirmation messages, invalid OTP error, privacy policy, customer support).
 9. **App Logo and Icon:** designed the Samam application icon.
 
-## Folder contents
-| Folder | What it contains |
+
+| Folder | Contents |
 |---|---|
-| `UI-Design/` | User interface design section (Word) and all screen designs |
-| `App-Icon/` | Samam application icon (dark and light) |
-| `Diagrams/` | Receive Notifications activity diagram (draw.io + PNG), JIT funding flow |
-| `Literature-Review-and-Related-Apps/` | Comparison table and presentation slides for the literature review and related applications |
+| `Activity-Diagrams/` | Activity diagrams for Log In, Log Out, Create Account, Reset Password, View Profile and Update Profile |
+| `Literature-Review-and-Related-Apps/` | Chapter 2 of the presentation: Information Gathering (literature review, JIT funding, related applications and comparison) |
+| `User-Interface-Design/` | Complete customer and administrator interfaces in Arabic and English |
+| `Logo/` | Samam logo and color guide |
